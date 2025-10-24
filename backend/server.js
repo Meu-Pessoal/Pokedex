@@ -40,3 +40,5 @@ app.get("/api/pokemon/:pokemon", async (req, res) => {
     }   
 
 })
+
+app.listen(PORT, () => console.log("Servidor rodando"))
